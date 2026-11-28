@@ -18,7 +18,7 @@ O primeiro é o custo de preparação. Ele envolve tudo que o agente precisa ler
 - documentação técnica;
 - histórico de decisões.
 
-O segundo é o custo de execução. É o trabalho específico que precisa ser realizado, como:
+O segundo é o custo de execução. é o trabalho específico que precisa ser realizado, como:
 
 - escrever um roteiro;
 - criar uma cena;
@@ -143,7 +143,7 @@ Depois será necessário utilizar mais tempo e mais tokens para uniformizar tudo
 
 Manter um agente trabalhando durante uma sessão muito longa também pode gerar desperdício.
 
-À medida que a conversa cresce, o agente pode carregar:
+à medida que a conversa cresce, o agente pode carregar:
 
 - mensagens antigas;
 - tentativas descartadas;
@@ -248,7 +248,7 @@ Os modelos mais avançados devem ser reservados para:
 
 Prompts como “analise tudo e faça o melhor possível” tendem a aumentar o consumo.
 
-É melhor definir:
+é melhor definir:
 
 - entrada;
 - objetivo;

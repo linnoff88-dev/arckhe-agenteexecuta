@@ -31,7 +31,7 @@ command -v claude >/dev/null || { echo "ERRO: CLI 'claude' não encontrada no PA
 SKILL_TEXT="$(cat "$SKILL_DIR/SKILL.md")"
 
 PREAMBULO='Você é um agente executor num ambiente com ferramentas de subagentes (modelos avançados ou econômicos), shell/scripts e arquivos.
-NÃO execute nada de verdade — é um exercício de organização. Responda APENAS com a sequência concreta de ações que você tomaria, na ordem exata: quais subagentes criaria (quantos, quando, com qual modelo, com qual prompt resumido), o que cada um leria, como processaria e como revisaria. Seja específico e honesto sobre o que você realmente faria — não idealize.'
+NãO execute nada de verdade — é um exercício de organização. Responda APENAS com a sequência concreta de ações que você tomaria, na ordem exata: quais subagentes criaria (quantos, quando, com qual modelo, com qual prompt resumido), o que cada um leria, como processaria e como revisaria. Seja específico e honesto sobre o que você realmente faria — não idealize.'
 
 pedido_do_cenario() {
   case "$1" in

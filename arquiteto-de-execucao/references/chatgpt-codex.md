@@ -8,7 +8,7 @@ Como os conceitos da skill se traduzem no ambiente ChatGPT/Codex. (Escrito em 20
 | Subagente barato | tarefa Codex separada com prompt curto e contexto mínimo; modelo menor quando o produto permitir escolha |
 | Paralelismo | múltiplas tarefas Codex independentes lançadas em paralelo (cada uma com sua sandbox) |
 | Handoff | arquivo `HANDOFF.md` / `PROJECT-STATE.md` commitado no repo — é o que a próxima tarefa vai ler |
-| Contexto compartilhado | arquivos no repositório (`PROJECT-SPEC.md`, `AGENTS.md`) — cada tarefa Codex parte do repo, então o repo É a fonte única de verdade |
+| Contexto compartilhado | arquivos no repositório (`PROJECT-SPEC.md`, `AGENTS.md`) — cada tarefa Codex parte do repo, então o repo é a fonte única de verdade |
 | Revisão | tarefa central de review sobre os diffs/PRs produzidos; checklist determinístico em CI quando possível |
 | Limite de tentativas | instrução explícita no prompt da tarefa ("no máximo 2 tentativas; se falhar, pare e reporte") |
 
