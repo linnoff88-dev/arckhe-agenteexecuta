@@ -1,8 +1,10 @@
+[![arckhe-agenteexecuta — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agenteexecuta/)
+
 # Arquiteto de Execução 🧭
 
 Skill que aplica uma etapa de arquitetura antes de trabalhos complexos com agentes de IA: decide conscientemente entre **sequência, paralelismo ou fluxo híbrido**, escolhe o executor mais barato que preserva qualidade e produz o plano **antes** de criar qualquer subagente.
 
-**Guia completo:** https://linnoff88-dev.github.io/agenteexecuta/guia/
+**Guia completo:** https://linnoff88-dev.github.io/arckhe-agenteexecuta/guia/
 
 ## Estrutura
 
